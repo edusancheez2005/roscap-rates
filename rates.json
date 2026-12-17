@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T01:55:42Z",
+  "updated": "2026-12-17T10:35:22Z",
   "updated_display": "17 December 2026",
-  "checked": "2026-12-17T01:55:42Z",
+  "checked": "2026-12-17T10:35:22Z",
   "stale": [],
   "rates": {
     "boe": {
@@ -15,7 +15,7 @@
       "changed_on": "2026-11-05",
       "source": "Bank of England, Bank Rate history",
       "stale": false,
-      "fetched_at": "2026-12-17T01:55:42Z"
+      "fetched_at": "2026-12-17T10:35:22Z"
     },
     "fed": {
       "name": "US Federal Funds Rate",
@@ -30,20 +30,20 @@
       "changed_on": "2026-12-10",
       "source": "Federal Reserve target range, via FRED (DFEDTARU, DFEDTARL)",
       "stale": false,
-      "fetched_at": "2026-12-17T01:55:42Z"
+      "fetched_at": "2026-12-17T10:35:22Z"
     },
     "euribor": {
       "name": "EURIBOR 3-Month",
-      "value": 2.941,
-      "display": "2.941%",
-      "change": 0.038,
-      "change_display": "+0.038%",
+      "value": 2.951,
+      "display": "2.951%",
+      "change": 0.01,
+      "change_display": "+0.010%",
       "change_basis": "move since the previous daily fixing",
-      "as_of": "2026-12-15",
-      "changed_on": "2026-12-15",
+      "as_of": "2026-12-16",
+      "changed_on": "2026-12-16",
       "source": "Euribor 3-month daily fixing, via euribor-rates.eu",
       "stale": false,
-      "fetched_at": "2026-12-17T01:55:42Z"
+      "fetched_at": "2026-12-17T10:35:22Z"
     }
   },
   "notes": "Change for the Fed and Bank of England is the size of the last policy decision; for Euribor it is the move since the previous daily fixing."
